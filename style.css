@@ -1,0 +1,17 @@
+:root {
+    --dark-gray: #343a40;
+    --light-gray: #e7e5e5;
+
+}
+
+.card_img_custom {
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 2rem;
+}
+
+.footer_custom {
+    background: var(--dark-gray);
+    color: var(--light-gray);
+    text-align: center;
+}
